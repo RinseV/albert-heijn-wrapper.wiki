@@ -13,12 +13,14 @@ Gets list of products for given product name.
 ### ProductOptions
 ```typescript
 {
+  page?: number
+  size?: number
   filter?: ProductFilter
   sort?: ProductSortOptions
   categoryId?: number
 }
 ```
-Can be supplied to `getProductsFromName` to filter on products.
+Can be supplied to `getProductsFromName` to filter on products, can also be used for basic pagination.
 
 ### ProductFilter
 ```typescript
